@@ -23,5 +23,11 @@
     "happy-dom": "^20.9.0",
     "pagefind": "^1.5.2",
     "vitest": "^4.1.5"
+  },
+  "pnpm": {
+    "overrides": {
+      "devalue": ">=5.8.1",
+      "serialize-javascript": ">=7.0.5"
+    }
   }
 }
